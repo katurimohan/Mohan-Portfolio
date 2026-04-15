@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohan's portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body style="margin: 0%;">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+
+  <Header>
+    <nav>
+      <span class="mohan">Mohan <span class="kumar">Kumar</span></span>
+      <div class="menu">
+        <a href="#offcannvas"><i class="fa-solid fa-bars" style="color: rgb(237, 240, 245);"></i></a>
+
+      </div>
+      <div class="links">
+        <a href="#hero" class="bttn">
+          <span class="t">Home</span>
+        </a>
+        <a href="#about" class="bttn">
+          <span class="t">About</span>
+        </a>
+        <a href="#skills" class="bttn">
+          <span class="t">Skills</span>
+        </a>
+        <a href="#resume" class="bttn">
+          <span class="t">Resume</span>
+        </a>
+        <a href="#projects" class="bttn">
+          <span class="t">Projects</span>
+        </a>
+        <a href="#contact" class="btn1">
+          <i class="fa-solid fa-user"></i>
+          <span class="t">Contact Me</span>
+        </a>
+      </div>
+      <div class="offcannvas" id="offcannvas">
+        <ol class="offcanvas-links">
+          <li class="offcanvas-first">
+            <a href="#hero"><span>Home</span></a>
+            <a href="#" class="close-btn"><i class="fa-solid fa-xmark"></i></a>
+          </li>
+          <li>
+            <a href="#about"><span>About</span></a>
+          </li>
+          <li>
+            <a href="#resume"><span>Resume</span></a>
+          </li>
+          <li>
+            <a href="#projects"><span>Projects</span></a>
+          </li>
+          <li>
+            <a href="#contact"><span>Contact Me</span></a>
+          </li>
+        </ol>
+      </div>
+    </nav>
+  </Header>
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <p class="hello">Hello!</p>
+        <h1>I'm <span class="M">Mohan</span><br><span>Kumar</span></h1>
+        <p class="subtitle">A Software Engineer</p>
+        <div class="buttons">
+          <button class="btn primary">
+            Resume<i class="fa-solid fa-arrow-down" style="color: rgb(0, 0, 0);"></i>
+          </button>
+          <button class="btn outline">Projects</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="./assests/Hero-profile.png" alt="profile">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ME SECTION ===== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-header">
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="about-content">
+        <div class="about-left">
+          <div class="about-image-wrapper">
+            <div class="ring-spinner"></div>
+            <div class="about-avatar">
+              <img src="./assests/DSC_0461.JPEG.jpeg" alt="Mohan Kumar">
+            </div>
+          </div>
+          <p class="about-bio">
+            I'm a full stack developer who blends creativity with technology to build
+            impactful solutions.
+          </p>
+        </div>
+
+        <div class="about-right">
+          <table class="info-table">
+            <tr>
+              <td class="info-label">Name</td>
+              <td class="info-separator">:</td>
+              <td class="info-value">Katuri Mohan Kumar</td>
+            </tr>
+            <tr>
+              <td class="info-label">Date of Birth</td>
+              <td class="info-separator">:</td>
+              <td class="info-value">January 12, 2004</td>
+            </tr>
+            <tr>
+              <td class="info-label">Address</td>
+              <td class="info-separator">:</td>
+              <td class="info-value">Eluru, Andhra Pradesh</td>
+            </tr>
+            <tr>
+              <td class="info-label">PIN Code</td>
+              <td class="info-separator">:</td>
+              <td class="info-value">534450</td>
+            </tr>
+            <tr>
+              <td class="info-label">Email</td>
+              <td class="info-separator">:</td>
+              <td class="info-value"><a href="mailto:katurimohankumar2@gmail.com">katurimohankumar2@gmail.com</a></td>
+            </tr>
+            <tr>
+              <td class="info-label">Phone</td>
+              <td class="info-separator">:</td>
+              <td class="info-value"><a href="tel:9848740009">9848740009</a></td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===== RESUME SECTION ===== -->
+  <section class="resume" id="resume">
+    <div class="resume-container">
+      <!-- Section Header -->
+      <div class="resume-header">
+        <div class="resume-title-wrapper">
+          <span class="resume-watermark">Resume</span>
+          <h2 class="resume-title">Resume</h2>
+        </div>
+        <p class="resume-subtitle">Combining hands-on experience with a solid educational background, I deliver
+          innovative, scalable solutions in full-stack development.</p>
+      </div>
+
+      <!-- Two Column Layout -->
+      <div class="resume-columns">
+        <!-- Education Column -->
+        <div class="resume-column">
+          <div class="resume-col-header">
+            <span class="resume-col-watermark">Education</span>
+            <h3 class="resume-col-title">Education</h3>
+          </div>
+          <div class="resume-entries">
+            <div class="resume-entry">
+              <div class="entry-icon education-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div class="entry-content">
+                <h4 class="entry-title">B-Tech - 7.24CGPA</h4>
+                <p class="entry-sub">Sir C R Reddy Engineering College</p>
+              </div>
+              <div class="entry-meta">
+                <span class="entry-year">2025</span>
+                <span class="entry-location"><i class="fa-solid fa-location-dot"></i> Eluru</span>
+              </div>
+            </div>
+            <div class="resume-entry">
+              <div class="entry-icon education-icon">
+                <i class="fa-solid fa-file-lines"></i>
+              </div>
+              <div class="entry-content">
+                <h4 class="entry-title">Inter - 88%</h4>
+                <p class="entry-sub">Narayana Junior College</p>
+              </div>
+              <div class="entry-meta">
+                <span class="entry-year">2021</span>
+                <span class="entry-location"><i class="fa-solid fa-location-dot"></i> Vijayawada</span>
+              </div>
+            </div>
+            <div class="resume-entry">
+              <div class="entry-icon education-icon">
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="entry-content">
+                <h4 class="entry-title">SSC - 90%</h4>
+                <p class="entry-sub">Sree Bharathi High School</p>
+              </div>
+              <div class="entry-meta">
+                <span class="entry-year">2019</span>
+                <span class="entry-location"><i class="fa-solid fa-location-dot"></i> Eluru</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resume Button -->
+      <div class="resume-btn-wrapper">
+        <a href="#" class="resume-download-btn">
+          Resume <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills" id="skills">
+    <div class="skills-container">
+      <div class="skills-header">
+        <h2 class="skills-title">My Skills</h2>
+      </div>
+      <p class="skills-subtitle">Mastering the full spectrum of web technologies, I seamlessly integrate front-end and
+        back-end development to create cohesive, high-performing applications that deliver exceptional user experiences
+        and meet diverse business needs.</p>
+
+      <div class="skills-grid">
+        <!-- Row 1 -->
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">HTML</span>
+            <span class="skill-percent">95%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 95%;"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">CSS</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">Java</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">Spring</span>
+            <span class="skill-percent">70%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">Spring Boot</span>
+            <span class="skill-percent">50%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 50%;"></div>
+          </div>
+        </div>
+
+
+
+        <!-- Row 5 -->
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">MySql</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span class="skill-name">Java</span>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section" id="projects">
+    <div class="projects-container">
+      <div class="projects-header">
+        <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+        <div class="title-underline"></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card">
+            <img src="assests/HMS.jpg" class="card-img-top" alt="HMS">
+            <div class="card-body">
+              <h5 class="card-title">HMS Project</h5>
+              <p class="card-text">This is a simple hospital management system.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card">
+            <img src="assests/E-commerce-Backend.jpg" class="card-img-top" alt="Ecom">
+            <div class="card-body">
+              <h5 class="card-title">E-commerce Backend</h5>
+              <p class="card-text">Simple backend application for E-Commerce.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card">
+            <img src="assests/Emotion recognation.jpg" class="card-img-top" alt="Emotion">
+            <div class="card-body">
+              <h5 class="card-title">Emotion Recognition</h5>
+              <p class="card-text">Emotion detection system.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card">
+            <img src="assests/HMS.jpg" class="card-img-top" alt="HMS">
+            <div class="card-body">
+              <h5 class="card-title">HMS Project</h5>
+              <p class="card-text">This is a simple hospital management system.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card">
+            <img src="assests/HMS.jpg" class="card-img-top" alt="HMS">
+            <div class="card-body">
+              <h5 class="card-title">HMS Project</h5>
+              <p class="card-text">This is a simple hospital management system.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card">
+            <img src="assests/HMS.jpg" class="card-img-top" alt="HMS">
+            <div class="card-body">
+              <h5 class="card-title">HMS Project</h5>
+              <p class="card-text">This is a simple hospital management system.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-container">
+      <div class="contact-header">
+        <h2 class="contact-title"><span class="contact-highlight">My</span> Contact</h2>
+      </div>
+      <form class="contact-form" action="#" method="POST">
+        <input type="text" class="contact-input" placeholder="Your Name" required>
+        <input type="email" class="contact-input" placeholder="Your Email" required>
+        <input type="tel" class="contact-input" placeholder="Your Phone">
+        <textarea class="contact-input contact-textarea" placeholder="Your Message" rows="5" required></textarea>
+        <div class="contact-btn-wrapper">
+          <button type="submit" class="contact-submit-btn">Send Now</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+
+
+  <!-- ===== FOOTER SECTION ===== -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-glow"></div>
+      <h2 class="footer-title">Full Stack Developer</h2>
+      <p class="footer-description">
+        I'm a full stack developer with a deep love for coding, passionately creating innovative, efficient, and
+        user-friendly web applications that make a difference.
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-icon"
+          aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon"
+          aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon"
+          aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="X">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+      </div>
+      <div class="footer-divider"></div>
+      <nav class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+        <a href="#projects">Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact Me</a>
+        <a href="mailto:katurimohankumar2@gmail.com" class="footer-hire">Hire Me</a>
+      </nav>
+      <p class="footer-copyright">&copy; 2026 Mohan Kumar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://kit.fontawesome.com/3151c60176.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+.nav{
+   
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+   
+}
+.links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    margin-right: 60px;
+
+}
+.mohan{
+    color: white;
+    margin-left: 20px;
+    font-size: 3rem;
+    margin-right: 20px;
+}   
+.kumar{
+    color: yellow;
+}
